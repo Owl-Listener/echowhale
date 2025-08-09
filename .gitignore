@@ -1,0 +1,26 @@
+# Virtual environment files
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+
+# Audio and data files
+*.wav
+*.mp3
+*.flac
+real_whale_data/
+uploads/
+
+# Generated files  
+static/plots/
+*.png
+*.jpg
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
